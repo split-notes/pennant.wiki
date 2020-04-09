@@ -26,7 +26,7 @@ Clone the pennant repo to anywhere BUT your GOPATH.
 I personally created a directory called "split-notes" in my "projects" directory, and then cloned Pennant right there
 
 Install necessary go packages
-> $ `go get github.com/golang/mock/mockgen@latest` \
+> $ `go get -u github.com/golang/mock/mockgen@latest` \
 > $ `go get -u github.com/golang/protobuf/protoc-gen-go`
 
 Install the Pennant cli tool
